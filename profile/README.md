@@ -11,7 +11,13 @@ kick generator.
 | <img src="https://raw.githubusercontent.com/tterraz-vibe-audio/noise_padifier/master/doc/captures/capture_dusk.png" width="220" alt="Noise Padifier"> | <img src="https://raw.githubusercontent.com/tterraz-vibe-audio/noise_padifier/master/doc/logo/logo_64.png" width="40" alt=""><br>**[Noise Padifier](https://github.com/tterraz-vibe-audio/noise_padifier)** | Pad effect: the input is convolved with shaped noise (0.1 to 30 s), so every note is smeared into a pad while keeping its timbre. | [Latest release](https://github.com/tterraz-vibe-audio/noise_padifier/releases/latest) |
 | <img src="https://raw.githubusercontent.com/tterraz-vibe-audio/thumpsten/master/doc/captures/forge_euphoric.png" width="220" alt="Thumpsten"> | <img src="https://raw.githubusercontent.com/tterraz-vibe-audio/thumpsten/master/doc/logo/logo_64.png" width="40" alt=""><br>**[Thumpsten](https://github.com/tterraz-vibe-audio/thumpsten)** | Kick generator for hardstyle and its neighbours: sine, triangle, saw or square body with pitch drop, punch (oscillator or WAV), three distortion stages with filters, resonant sweep, click, clean sub, stereo width, envelopes drawn on the kick, looped preview at the host's tempo; instrument and standalone program. | [Latest release](https://github.com/tterraz-vibe-audio/thumpsten/releases/latest) |
 
-## Common ground
+## Tools
+
+- **[flp2ardour](https://github.com/tterraz-vibe-audio/flp2ardour)**: converts an FL Studio 21
+  project into an Ardour session, with free plugins in place of FL's native effects (tracks,
+  samples, MIDI, mixer, automation, VST3 settings). Python script, Windows and Linux.
+
+## Common ground (plugins)
 
 - Built with [DPF](https://github.com/DISTRHO/DPF); same layout across the plugins.
 - Factory and user presets, A/B comparison, two colour themes.
@@ -27,7 +33,7 @@ kick generator.
 ## License and credits
 
 Brimstone Maximizer is under GPL 2 (like the original swh-plugins code), Tinplate Reverb, Noise
-Padifier and Thumpsten under GPL 3. Original algorithms by Steve Harris (swh-plugins), Tim Goetze (CAPS) and Jon
+Padifier, Thumpsten and flp2ardour under GPL 3. Original algorithms by Steve Harris (swh-plugins), Tim Goetze (CAPS) and Jon
 Dattorro. Thanks to the DPF authors.
 
 Personal projects, developed with [Claude Code](https://claude.com/claude-code). Bug reports and
